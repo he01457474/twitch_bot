@@ -1574,6 +1574,7 @@
                     <li class="nav-item"><a class="nav-link" href="#fun"><i class="fa-solid fa-gamepad"></i><span class="nav-copy"><span>娛樂互動</span><small>FUN &amp; INTERACTION</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#valorant"><i class="fa-solid fa-crosshairs"></i><span class="nav-copy"><span>VALORANT 戰績</span><small>VALORANT STATS</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#tft"><i class="fa-solid fa-chess-board"></i><span class="nav-copy"><span>聯盟戰棋戰績</span><small>TEAMFIGHT TACTICS</small></span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#live-tools"><i class="fa-solid fa-microphone-lines"></i><span class="nav-copy"><span>直播互動</span><small>LIVE TOOLS</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#management"><i class="fa-solid fa-shield-halved"></i><span class="nav-copy"><span>管理與後台</span><small>MANAGEMENT DASHBOARD</small></span></a></li>
                 </ul>
             </div>
@@ -1608,6 +1609,8 @@
 
     <div class="container">
 
+        <p class="text-white-50 small mb-4"><i class="fa-solid fa-circle-info me-1"></i>這裡是全部指令的完整說明。每個頻道開的功能不同，在聊天室輸入 <span class="cmd-badge" onclick="copyText('!幫助')">!幫助</span> 可以拿到該頻道自己的指令清單，只列出那台現在能用的指令。</p>
+
         <div id="checkin" class="cmd-section">
             <div class="section-header">
                 <i class="fa-solid fa-calendar-check section-icon"></i>
@@ -1617,7 +1620,7 @@
                 <div class="col-md-6 col-lg-4 searchable-item">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-calendar-check me-2"></i>每日簽到</h5>
-                        <p class="card-desc">每次簽到基礎 +30 EXP，連續簽到每個開台日多 +5，第 30 天起封頂 +175 EXP。<br><span class="text-white-50 small">每日限一次，需開台狀態；同一台北日期只計一次。正常簽到有 1% 機率取得禁言券；總簽到次數每達 50、100、150… 次取得 1 張禁言券；連續觀賞每達 50、100、150… 場取得 1 張禁言券。</span></p>
+                        <p class="card-desc">每次簽到基礎 +30 EXP，連續簽到每個開台日多 +5，第 30 天起封頂 +175 EXP。<br><span class="text-white-50 small">以上 EXP 與機率為預設值，各台可在設定中心調整。每日限一次，需開台狀態；同一台北日期只計一次。正常簽到有 1% 機率取得禁言券；總簽到次數每達 50、100、150… 次取得 1 張禁言券；連續觀賞每達 50、100、150… 場取得 1 張禁言券。</span></p>
                         <div class="mt-3"><span class="cmd-badge" onclick="copyText('!簽到')">!簽到</span></div>
                     </div>
                 </div>
@@ -1625,17 +1628,17 @@
                 <div class="col-md-6 col-lg-4 searchable-item">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-rotate-left me-2"></i>補簽</h5>
-                        <p class="card-desc">補回最近漏掉的開台日，每次固定 +30 EXP，不恢復連續簽到、不參與禁言券隨機抽取；仍計入總簽到次數，每達 50、100、150… 次可獲得 1 張禁言券。每月可使用次數依頻道設定，且需在直播中使用。</p>
+                        <p class="card-desc">補回最近漏掉的開台日，每次預設 +30 EXP，不恢復連續簽到、不參與禁言券隨機抽取；仍計入總簽到次數，每達 50、100、150… 次可獲得 1 張禁言券。每月可使用次數依頻道設定，且需在直播中使用。</p>
                         <div class="mt-3"><span class="cmd-badge" onclick="copyText('!補簽')">!補簽</span></div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="我的排名 @ID">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="我的排名 @ID 月榜">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-trophy me-2"></i>排行榜</h5>
                         <p class="card-desc">查看本月前 10 名簽到排行榜，或查詢自己在頻道中的即時排名。月榜會依台北時間的簽到日期明細統計，不使用過期快取。</p>
                         <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>查詢他人需 MOD+ 權限</div>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!本月排名')">!本月排名</span> <span class="cmd-badge" onclick="copyText('!我的排名')">!我的排名</span></div>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!月榜')">!月榜</span> <span class="cmd-badge" onclick="copyText('!本月排名')">!本月排名</span> <span class="cmd-badge" onclick="copyText('!我的排名')">!我的排名</span></div>
                         <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">更多用法</button><template><span class="cmd-badge" onclick="copyText('!我的排名 @ID')">!我的排名 @ID</span></template></div>
                     </div>
                 </div>
@@ -1712,12 +1715,13 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="top 排行榜 活躍排行榜">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-chart-line me-2"></i>活躍排行榜</h5>
                         <p class="card-desc">查看本台前 1～20 名活躍觀眾，依觀看時間、發言量與簽到 EXP 排名。<br><span class="text-white-50 small">未開啟簽到的頻道只計算觀看與發言。</span></p>
                         <div class="feature-note note-info"><i class="fa-solid fa-users"></i>所有觀眾可使用｜頻道共用 10 秒冷卻</div>
                         <div><span class="cmd-badge" onclick="copyText('!活躍榜')">!活躍榜</span> <span class="cmd-badge" onclick="copyText('!top5')">!top5</span> <span class="cmd-badge" onclick="copyText('!top20')">!top20</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!top')">!top</span> <span class="cmd-badge" onclick="copyText('!排行榜')">!排行榜</span> <span class="cmd-badge" onclick="copyText('!活躍排行榜')">!活躍排行榜</span></template></div>
                     </div>
                 </div>
 
@@ -1749,20 +1753,38 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="劵 卷">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="換算 rate 美金 日圓">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-coins me-2"></i>匯率換算</h5>
+                        <p class="card-desc">把外幣換算成台幣，數字可以寫「1萬」「3千」，幣別可用中文或代碼。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!匯率 100 美金')">!匯率 100 美金</span> <span class="cmd-badge" onclick="copyText('!匯率 1萬日圓')">!匯率 1萬日圓</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!換算')">!換算</span> <span class="cmd-badge" onclick="copyText('!rate')">!rate</span></template></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="幾點 time">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-earth-asia me-2"></i>世界時間</h5>
+                        <p class="card-desc">查某個國家或城市現在的日期與時間。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!時間 日本')">!時間 日本</span> <span class="cmd-badge" onclick="copyText('!時間 紐約')">!時間 紐約</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!幾點')">!幾點</span> <span class="cmd-badge" onclick="copyText('!time')">!time</span></template></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="劵 卷 我的券 票券">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-ticket me-2"></i>我的虛擬券</h5>
                         <p class="card-desc">查詢禁言券與保護券的持有量，也會顯示本場各券的使用量與上限；未開台時會標示目前未開台。禁言券可在直播中指定一名觀眾禁言，被指定者持有保護券時可抵銷一次禁言。</p>
                         <div class="feature-note note-info"><i class="fa-solid fa-calendar-check"></i>禁言券由正常簽到 1% 機率取得；總簽到與連續觀賞每達 50、100、150… 次／場，各取得 1 張禁言券。補簽只計入總簽到里程碑。</div>
                         <div><span class="cmd-badge" onclick="copyText('!券')">!券</span></div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!劵')">!劵</span> <span class="cmd-badge" onclick="copyText('!卷')">!卷</span></template></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!劵')">!劵</span> <span class="cmd-badge" onclick="copyText('!卷')">!卷</span> <span class="cmd-badge" onclick="copyText('!我的券')">!我的券</span> <span class="cmd-badge" onclick="copyText('!我的劵')">!我的劵</span> <span class="cmd-badge" onclick="copyText('!我的卷')">!我的卷</span> <span class="cmd-badge" onclick="copyText('!票券')">!票券</span> <span class="cmd-badge" onclick="copyText('!票劵')">!票劵</span> <span class="cmd-badge" onclick="copyText('!票卷')">!票卷</span></template></div>
                     </div>
                 </div>
 
                 <div class="col-md-6 col-lg-4 searchable-item">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-circle-question me-2"></i>指令幫助</h5>
-                        <p class="card-desc">獲取完整的機器人指令列表連結，隨時查閱所有可用功能。</p>
+                        <p class="card-desc">取得這個頻道自己的指令清單連結，只列出這台現在有開的指令；沒有設定的頻道會給這份完整手冊。</p>
                         <div class="mt-3"><span class="cmd-badge" onclick="copyText('!幫助')">!幫助</span></div>
                     </div>
                 </div>
@@ -1795,6 +1817,7 @@
                             <span class="cmd-badge" onclick="copyText('!yes')">!yes (答應)</span>
                             <span class="cmd-badge" onclick="copyText('!cp')">!cp (名錄)</span>
                         </div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!marry')">!marry</span> <span class="cmd-badge" onclick="copyText('!我願意')">!我願意</span> <span class="cmd-badge" onclick="copyText('!accept')">!accept</span> <span class="cmd-badge" onclick="copyText('!伴侶')">!伴侶</span> <span class="cmd-badge" onclick="copyText('!老公')">!老公</span> <span class="cmd-badge" onclick="copyText('!老婆')">!老婆</span> <span class="cmd-badge" onclick="copyText('!后宮')">!后宮</span></template></div>
                     </div>
                 </div>
 
@@ -1807,6 +1830,7 @@
                             <span class="cmd-badge" onclick="copyText('!離婚')">!離婚</span>
                             <span class="cmd-badge" onclick="copyText('!確認離婚')">!確認離婚</span>
                         </div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!divorce')">!divorce</span></template></div>
                     </div>
                 </div>
                 
@@ -1882,7 +1906,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftmatches">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftmatches 戰棋最近">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-list-ol me-2"></i>最近對戰</h5>
                         <p class="card-desc">預設顯示最近 5 場，可指定 5～20 場，以圖片呈現名次、賽季、模式、開始時間與時長；台主單場 LP 僅在資料足以確認時顯示。</p>
@@ -1891,11 +1915,11 @@
                             <span class="cmd-badge" onclick="copyText('!TFT最近 20')">!TFT最近 20</span>
                             <span class="cmd-badge" onclick="copyText('!TFT最近 @ID')">!TFT最近 @ID</span>
                         </div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!tftmatches')">!tftmatches</span></template></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!戰棋最近')">!戰棋最近</span> <span class="cmd-badge" onclick="copyText('!tftmatches')">!tftmatches</span></template></div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftchange">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftchange 戰棋變化">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-arrow-trend-up me-2"></i>牌位變化</h5>
                         <p class="card-desc">比較指定期間內的牌位、換算分數、對戰場數與前四率。若歷史不足，會顯示目前可比較的實際期間。</p>
@@ -1904,11 +1928,11 @@
                             <span class="cmd-badge" onclick="copyText('!TFT變化 30 @ID')">!TFT變化 30 @ID</span>
                         </div>
                         <div class="mt-2 text-white-50 small">可查詢 1～90 天，預設 7 天；換季後會自動以新賽季建立比較基準，舊賽季紀錄仍會保留。</div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!tftchange')">!tftchange</span></template></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!戰棋變化')">!戰棋變化</span> <span class="cmd-badge" onclick="copyText('!tftchange')">!tftchange</span></template></div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftstats">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="tftstats 戰棋場次">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-chart-simple me-2"></i>本季與直播戰報</h5>
                         <p class="card-desc">一般查詢顯示本季總場次、前四比例、平均名次及第 1／8 名場數；加上「本場」或「上場」可查看該次直播的場數、LP 變化、前四、吃雞與平均名次。</p>
@@ -1919,7 +1943,16 @@
                             <span class="cmd-badge" onclick="copyText('!TFT場次 上場')">!TFT場次 上場</span>
                             <span class="cmd-badge" onclick="copyText('!TFT場次 @ID')">!TFT場次 @ID</span>
                         </div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!tftstats')">!tftstats</span></template></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!戰棋場次')">!戰棋場次</span> <span class="cmd-badge" onclick="copyText('!tftstats')">!tftstats</span></template></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="上一季TFT tftprevious 上季">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-box-archive me-2"></i>上一季牌位</h5>
+                        <p class="card-desc">查看上一季 BOT 最後記到的牌位，不是官方季末結算；沒加對象就是查台主。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!TFT上季')">!TFT上季</span> <span class="cmd-badge" onclick="copyText('!TFT上季 名字#TAG')">!TFT上季 名字#TAG</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!上一季TFT')">!上一季TFT</span> <span class="cmd-badge" onclick="copyText('!tftprevious')">!tftprevious</span></template></div>
                     </div>
                 </div>
 
@@ -1953,6 +1986,51 @@
             </div>
 
 
+        </div>
+
+        <div id="live-tools" class="cmd-section">
+            <div class="section-header">
+                <i class="fa-solid fa-microphone-lines section-icon"></i>
+                <div><h2 class="gradient-text">直播互動</h2><span class="en-sub-title">LIVE TOOLS</span></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="song 歌回">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-music me-2"></i>現正演唱</h5>
+                        <p class="card-desc">歌回時查看現在正在唱的歌；台主在設定中心開啟「歌回」才有。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!歌名')">!歌名</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!song')">!song</span></template></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="投票狀態 結束投票 取消投票 poll">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-square-poll-vertical me-2"></i>Twitch 投票</h5>
+                        <p class="card-desc">開一個 Twitch 官方投票：標題和選項用空白隔開，最後可加秒數。台主在設定中心的「Twitch 互動」開啟才有。</p>
+                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>開投票、結束與取消限台主、MOD（台主可開放 VIP）；!投票狀態 大家都能用</div>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!投票 晚餐吃什麼 拉麵 壽司 火鍋 120')">!投票 晚餐吃什麼 拉麵 壽司 火鍋 120</span> <span class="cmd-badge" onclick="copyText('!投票狀態')">!投票狀態</span> <span class="cmd-badge" onclick="copyText('!結束投票')">!結束投票</span> <span class="cmd-badge" onclick="copyText('!取消投票')">!取消投票</span></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="取消釘選 pin">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-thumbtack me-2"></i>釘選訊息</h5>
+                        <p class="card-desc">讓 BOT 送出一則訊息並釘選在聊天室上方，可加秒數，不加就釘到下播。</p>
+                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主、MOD</div>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!釘選 600 今晚 10 點抽獎')">!釘選 600 今晚 10 點抽獎</span> <span class="cmd-badge" onclick="copyText('!取消釘選')">!取消釘選</span></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="取消揪團 raid">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-people-arrows me-2"></i>揪團</h5>
+                        <p class="card-desc">帶聊天室的觀眾一起揪團（Raid）到別的頻道。</p>
+                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主本人、作者與管理員</div>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!揪團 @頻道名稱')">!揪團 @頻道名稱</span> <span class="cmd-badge" onclick="copyText('!取消揪團')">!取消揪團</span></div>
+                    </div>
+                </div>
+
+            </div>
         </div>
 
         <div id="management" class="cmd-section">
@@ -2022,14 +2100,13 @@
                         </thead>
                         <tbody id="adminTableBody">
                             <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-comments"></i>聊天室管理 <small>MODERATION &amp; TICKETS</small></div></td></tr>
-                            <tr class="searchable-row" data-search-aliases="B 600 B隨機 回覆禁言">
+                            <tr class="searchable-row" data-search-aliases="600 B隨機 回覆禁言">
                                 <td>
                                     <div class="d-flex flex-wrap gap-2 mb-3">
                                         <span class="cmd-badge" onclick="copyText('!B人 @ID')">!B人</span>
                                         <span class="cmd-badge" onclick="copyText('!600')">!600</span>
                                         <span class="cmd-badge" onclick="copyText('!B隨機 @ID')">!B隨機</span>
                                     </div>
-                                    <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!B @ID')">!B</span></template></div>
                                     <div><span class="cmd-type-tag type-ban">禁言 (TIMEOUT)</span></div>
                                 </td>
                                 <td>
@@ -2093,6 +2170,7 @@
                                         <span class="cmd-badge" onclick="copyText('!全體給券')">!全體給券</span>
                                         <span class="cmd-badge" onclick="copyText('!收券 @觀眾 保護 1')">!收券</span>
                                     </div>
+                                    <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!在線給券')">!在線給券</span> <span class="cmd-badge" onclick="copyText('!觀眾給券')">!觀眾給券</span></template></div>
                                     <div><span class="cmd-type-tag type-active">虛擬券管理 (TICKETS)</span></div>
                                 </td>
                                 <td>
