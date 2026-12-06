@@ -1574,7 +1574,6 @@
                     <li class="nav-item"><a class="nav-link" href="#fun"><i class="fa-solid fa-gamepad"></i><span class="nav-copy"><span>娛樂互動</span><small>FUN &amp; INTERACTION</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#valorant"><i class="fa-solid fa-crosshairs"></i><span class="nav-copy"><span>VALORANT 戰績</span><small>VALORANT STATS</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#tft"><i class="fa-solid fa-chess-board"></i><span class="nav-copy"><span>聯盟戰棋戰績</span><small>TEAMFIGHT TACTICS</small></span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="#live-tools"><i class="fa-solid fa-microphone-lines"></i><span class="nav-copy"><span>直播互動</span><small>LIVE TOOLS</small></span></a></li>
                     <li class="nav-item"><a class="nav-link" href="#management"><i class="fa-solid fa-shield-halved"></i><span class="nav-copy"><span>管理與後台</span><small>MANAGEMENT DASHBOARD</small></span></a></li>
                 </ul>
             </div>
@@ -1833,6 +1832,15 @@
                         <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!divorce')">!divorce</span></template></div>
                     </div>
                 </div>
+
+                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="song 歌回 歌名">
+                    <div class="glass-card">
+                        <h5 class="card-title"><i class="fa-solid fa-music me-2"></i>現正演唱</h5>
+                        <p class="card-desc">歌回時查看現在正在唱的歌；台主在設定中心開啟「歌回」才有。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!歌名')">!歌名</span></div>
+                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!song')">!song</span></template></div>
+                    </div>
+                </div>
                 
             </div>
         </div>
@@ -1986,51 +1994,6 @@
             </div>
 
 
-        </div>
-
-        <div id="live-tools" class="cmd-section">
-            <div class="section-header">
-                <i class="fa-solid fa-microphone-lines section-icon"></i>
-                <div><h2 class="gradient-text">直播互動</h2><span class="en-sub-title">LIVE TOOLS</span></div>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="song 歌回">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-music me-2"></i>現正演唱</h5>
-                        <p class="card-desc">歌回時查看現在正在唱的歌；台主在設定中心開啟「歌回」才有。</p>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!歌名')">!歌名</span></div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!song')">!song</span></template></div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="投票狀態 結束投票 取消投票 poll">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-square-poll-vertical me-2"></i>Twitch 投票</h5>
-                        <p class="card-desc">開一個 Twitch 官方投票：標題和選項用空白隔開，最後可加秒數。台主在設定中心的「Twitch 互動」開啟才有。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>開投票、結束與取消限台主、MOD（台主可開放 VIP）；!投票狀態 大家都能用</div>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!投票 晚餐吃什麼 拉麵 壽司 火鍋 120')">!投票 晚餐吃什麼 拉麵 壽司 火鍋 120</span> <span class="cmd-badge" onclick="copyText('!投票狀態')">!投票狀態</span> <span class="cmd-badge" onclick="copyText('!結束投票')">!結束投票</span> <span class="cmd-badge" onclick="copyText('!取消投票')">!取消投票</span></div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="取消釘選 pin">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-thumbtack me-2"></i>釘選訊息</h5>
-                        <p class="card-desc">讓 BOT 送出一則訊息並釘選在聊天室上方，可加秒數，不加就釘到下播。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主、MOD</div>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!釘選 600 今晚 10 點抽獎')">!釘選 600 今晚 10 點抽獎</span> <span class="cmd-badge" onclick="copyText('!取消釘選')">!取消釘選</span></div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="取消揪團 raid">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-people-arrows me-2"></i>揪團</h5>
-                        <p class="card-desc">帶聊天室的觀眾一起揪團（Raid）到別的頻道。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主本人、作者與管理員</div>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!揪團 @頻道名稱')">!揪團 @頻道名稱</span> <span class="cmd-badge" onclick="copyText('!取消揪團')">!取消揪團</span></div>
-                    </div>
-                </div>
-
-            </div>
         </div>
 
         <div id="management" class="cmd-section">
@@ -2222,7 +2185,32 @@
                                 </td>
                             </tr>
 
-                            <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-coins"></i>Twitch 官方點數 <small>PREDICTIONS</small></div></td></tr>
+                            <tr class="searchable-row" data-search-aliases="取消釘選 pin 釘選訊息">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!釘選')">!釘選</span><span class="cmd-badge" onclick="copyText('!取消釘選')">!取消釘選</span></div>
+                                    <div><span class="cmd-type-tag type-announce">釘選訊息 (PIN)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!釘選 [秒數] 內容</div>
+                                        <div class="param-text">BOT 送出這則訊息並釘選在聊天室上方；秒數可省略，不填就釘到下播。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-blue">!取消釘選</div>
+                                        <div class="param-text">取消目前 BOT 釘選的訊息。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                        <span class="role-badge role-mod"><i class="fa-solid fa-shield-halved"></i> 頻道 MOD</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">台主需在設定中心的「Twitch 互動」開啟釘選。</p>
+                                </td>
+                            </tr>
+
+                            <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-coins"></i>Twitch 官方互動 <small>PREDICTIONS &amp; POLLS</small></div></td></tr>
                             <tr class="searchable-row" data-search-aliases="確認結算 取消賭盤 確認取消賭盤">
                                 <td>
                                     <div class="d-flex flex-wrap gap-2 mb-3">
@@ -2290,6 +2278,35 @@
                                 </td>
                             </tr>
 
+                            <tr class="searchable-row" data-search-aliases="投票狀態 結束投票 取消投票 poll Twitch投票">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!投票')">!投票</span><span class="cmd-badge" onclick="copyText('!投票狀態')">!投票狀態</span><span class="cmd-badge" onclick="copyText('!結束投票')">!結束投票</span><span class="cmd-badge" onclick="copyText('!取消投票')">!取消投票</span></div>
+                                    <div><span class="cmd-type-tag type-prediction">官方投票 (POLL)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!投票 題目 選項一 選項二 [秒數]</div>
+                                        <div class="param-text">開一個 Twitch 官方投票，題目與選項用空白隔開，最後可加秒數。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-green">!投票狀態</div>
+                                        <div class="param-text">查看目前投票的票數，所有觀眾都能用。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-red">!結束投票／!取消投票</div>
+                                        <div class="param-text">提早結束並公布結果，或直接取消這次投票。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                        <span class="role-badge role-mod"><i class="fa-solid fa-shield-halved"></i> 頻道 MOD</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">開投票、結束與取消限上述權限，台主可在設定中心開放給 VIP；台主需在「Twitch 互動」開啟投票。</p>
+                                </td>
+                            </tr>
+
                             <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-sliders"></i>頻道設定 <small>CHANNEL TOOLS</small></div></td></tr>
 
                             <tr class="searchable-row" data-search-aliases="acmd newcmd dcmd rmcmd clist lscmd">
@@ -2348,6 +2365,30 @@
                                         <span class="role-badge role-mod"><i class="fa-solid fa-shield-halved"></i> 頻道 MOD</span>
                                     </div>
                                     <p class="mb-0 mt-2 small text-white-50">允許 MOD 以上權限協助台主更改遊戲分類。</p>
+                                </td>
+                            </tr>
+
+                            <tr class="searchable-row" data-search-aliases="取消揪團 raid">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!揪團')">!揪團</span><span class="cmd-badge" onclick="copyText('!取消揪團')">!取消揪團</span></div>
+                                    <div><span class="cmd-type-tag type-category">揪團 (RAID)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!揪團 @頻道名稱</div>
+                                        <div class="param-text">帶聊天室的觀眾一起揪團（Raid）到指定頻道。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-blue">!取消揪團</div>
+                                        <div class="param-text">在 Twitch 倒數結束前取消這次揪團。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">限台主本人與最高管理員；台主需在設定中心的「Twitch 互動」開啟揪團。</p>
                                 </td>
                             </tr>
 
