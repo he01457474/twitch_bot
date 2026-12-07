@@ -1696,21 +1696,9 @@
 
                 <div class="col-md-6 col-lg-4 searchable-item">
                     <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-id-badge me-2"></i>自訂稱號</h5>
-                        <p class="card-desc">可替本頻道觀眾設定 1～12 字的專屬稱號。預設為「替換」，設定後只顯示自訂稱號。</p>
-                        <div class="title-mode-grid" aria-label="稱號顯示模式">
-                            <div class="title-mode"><strong>替換</strong><small>有自訂稱號時，只顯示自訂稱號。</small></div>
-                            <div class="title-mode"><strong>並列</strong><small>顯示「等級稱號｜自訂稱號」。</small></div>
-                            <div class="title-mode"><strong>等級</strong><small>保留稱號資料，但查詢時只顯示原本等級稱號。</small></div>
-                        </div>
-                        <div class="feature-note note-info"><i class="fa-solid fa-shield-halved"></i>設定、移除與模式切換僅限作者、最高管理員或本頻道台主；查詢開放所有觀眾</div>
-                        <div class="feature-note note-info"><i class="fa-solid fa-table-list"></i>模式只影響聊天室；設定中心的活躍榜固定同時顯示「等級稱號｜自訂稱號」。</div>
-                        <div>
-                            <span class="cmd-badge" onclick="copyText('!稱號設定 @使用者 稱號')">!稱號設定 @使用者 稱號</span>
-                            <span class="cmd-badge" onclick="copyText('!稱號移除 @使用者')">!稱號移除 @使用者</span>
-                            <span class="cmd-badge" onclick="copyText('!稱號查詢 @使用者')">!稱號查詢 @使用者</span>
-                            <span class="cmd-badge" onclick="copyText('!稱號模式 替換')">!稱號模式 替換</span>
-                        </div>
+                        <h5 class="card-title"><i class="fa-solid fa-id-badge me-2"></i>稱號查詢</h5>
+                        <p class="card-desc">查看觀眾目前的自訂稱號。自訂稱號是台主替觀眾設定的 1～12 字專屬稱號。</p>
+                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!稱號查詢 @使用者')">!稱號查詢 @使用者</span></div>
                     </div>
                 </div>
 
@@ -1878,15 +1866,6 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="bindval">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-link me-2"></i>綁定台主帳號</h5>
-                        <p class="card-desc">綁定本頻道台主的 VALORANT 帳號，讓觀眾未帶參數時可直接查詢台主的牌位與最近對戰。台主也可以在設定中心的「資料與遊戲 → 遊戲帳號與戰績」設定。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主或最高管理員</div>
-                        <div class="mt-3"><span class="cmd-badge" onclick="copyText('!綁定VAL 名字#TAG')">!綁定VAL 名字#TAG</span></div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!bindval')">!bindval</span></template></div>
-                    </div>
-                </div>
 
             </div>
         </div>
@@ -1964,32 +1943,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="bindtft">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-link me-2"></i>綁定台主帳號</h5>
-                        <p class="card-desc">綁定本頻道台主的 Riot ID。未指定伺服器時預設台服，其他伺服器需在 Riot ID 前加上「韓服」或「東南亞服」。台主也可以在設定中心的「資料與遊戲 → 遊戲帳號與戰績」設定。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主或最高管理員</div>
-                        <div>
-                            <span class="cmd-badge" onclick="copyText('!綁定TFT 名字#TAG')">!綁定TFT 名字#TAG</span>
-                            <span class="cmd-badge" onclick="copyText('!綁定TFT 韓服 名字#TAG')">!綁定TFT 韓服 名字#TAG</span>
-                            <span class="cmd-badge" onclick="copyText('!綁定TFT 東南亞服 名字#TAG')">!綁定TFT 東南亞服 名字#TAG</span>
-                        </div>
-                        <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!bindtft')">!bindtft</span></template></div>
-                    </div>
-                </div>
 
-                <div class="col-md-6 col-lg-4 searchable-item">
-                    <div class="glass-card">
-                        <h5 class="card-title"><i class="fa-solid fa-clock-rotate-left me-2"></i>補入歷史</h5>
-                        <p class="card-desc">BOT 會定期自動更新並逐步補入歷史對戰，也可由管理者手動補入較完整資料。手動可指定 20～250 個對戰；「完整」模式最多掃描 250 個對戰。</p>
-                        <div class="feature-note note-vip"><i class="fa-solid fa-lock"></i>限台主或最高管理員</div>
-                        <div>
-                            <span class="cmd-badge" onclick="copyText('!TFT補資料')">!TFT補資料</span>
-                            <span class="cmd-badge" onclick="copyText('!TFT補資料 100 名字#TAG')">!TFT補資料 100 名字#TAG</span>
-                            <span class="cmd-badge" onclick="copyText('!TFT補資料 完整 名字#TAG')">!TFT補資料 完整 名字#TAG</span>
-                        </div>
-                    </div>
-                </div>
 
             </div>
 
@@ -2311,6 +2265,78 @@
                                 </td>
                             </tr>
 
+                            <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-gamepad"></i>遊戲帳號 <small>GAME ACCOUNTS</small></div></td></tr>
+                            <tr class="searchable-row" data-search-aliases="bindval 綁定VAL VALORANT">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!綁定VAL')">!綁定VAL</span></div>
+                                    <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!bindval')">!bindval</span></template></div>
+                                    <div><span class="cmd-type-tag type-custom">綁定 VALORANT (BIND)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!綁定VAL 名字#TAG</div>
+                                        <div class="param-text">綁定台主的 VALORANT 帳號，觀眾沒加對象時就查台主的牌位與最近對戰。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">也可以在設定中心的「資料與遊戲 → 遊戲帳號與戰績」設定。</p>
+                                </td>
+                            </tr>
+
+                            <tr class="searchable-row" data-search-aliases="bindtft 綁定TFT TFT">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!綁定TFT')">!綁定TFT</span></div>
+                                    <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!bindtft')">!bindtft</span></template></div>
+                                    <div><span class="cmd-type-tag type-custom">綁定 TFT (BIND)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!綁定TFT 名字#TAG</div>
+                                        <div class="param-text">綁定台主的 Riot ID，沒寫伺服器時預設台服。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-blue">!綁定TFT 韓服 名字#TAG</div>
+                                        <div class="param-text">其他伺服器在 Riot ID 前加「韓服」或「東南亞服」。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">也可以在設定中心的「資料與遊戲 → 遊戲帳號與戰績」設定。</p>
+                                </td>
+                            </tr>
+
+                            <tr class="searchable-row" data-search-aliases="TFT補資料 戰棋補資料 tftbackfill 補入歷史">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!TFT補資料')">!TFT補資料</span></div>
+                                    <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!戰棋補資料')">!戰棋補資料</span> <span class="cmd-badge" onclick="copyText('!tftbackfill')">!tftbackfill</span></template></div>
+                                    <div><span class="cmd-type-tag type-active">補入歷史 (BACKFILL)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!TFT補資料 100 名字#TAG</div>
+                                        <div class="param-text">手動補入指定數量的對戰，可填 20～250。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-green">!TFT補資料 完整 名字#TAG</div>
+                                        <div class="param-text">「完整」模式最多掃描 250 個對戰。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">BOT 平常會定期自動更新並逐步補入歷史，這是想一次補完整時用的。</p>
+                                </td>
+                            </tr>
+
                             <tr class="table-group-row"><td colspan="3"><div class="table-group-title"><i class="fa-solid fa-sliders"></i>頻道設定 <small>CHANNEL TOOLS</small></div></td></tr>
 
                             <tr class="searchable-row" data-search-aliases="acmd newcmd dcmd rmcmd clist lscmd">
@@ -2393,6 +2419,34 @@
                                         <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
                                     </div>
                                     <p class="mb-0 small text-white-50">限台主本人與最高管理員；台主需在設定中心的「Twitch 互動」開啟揪團。</p>
+                                </td>
+                            </tr>
+
+                            <tr class="searchable-row" data-search-aliases="稱號設定 稱號移除 稱號模式 自訂稱號">
+                                <td>
+                                    <div class="d-flex flex-wrap gap-2 mb-3"><span class="cmd-badge" onclick="copyText('!稱號設定')">!稱號設定</span><span class="cmd-badge" onclick="copyText('!稱號移除')">!稱號移除</span><span class="cmd-badge" onclick="copyText('!稱號模式')">!稱號模式</span></div>
+                                    <div><span class="cmd-type-tag type-promo">自訂稱號 (TITLE)</span></div>
+                                </td>
+                                <td>
+                                    <div class="param-item">
+                                        <div class="param-key key-purple">!稱號設定 @使用者 稱號</div>
+                                        <div class="param-text">替觀眾設定 1～12 字的專屬稱號。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-red">!稱號移除 @使用者</div>
+                                        <div class="param-text">移除觀眾的自訂稱號。</div>
+                                    </div>
+                                    <div class="param-item">
+                                        <div class="param-key key-blue">!稱號模式 替換／並列／等級</div>
+                                        <div class="param-text">替換：只顯示自訂稱號（預設）；並列：顯示「等級稱號｜自訂稱號」；等級：只顯示原本等級稱號。</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                                        <span class="role-badge role-admin"><i class="fa-solid fa-user-secret"></i> 最高管理員</span>
+                                        <span class="role-badge role-owner"><i class="fa-solid fa-crown"></i> 頻道台主</span>
+                                    </div>
+                                    <p class="mb-0 small text-white-50">模式只影響聊天室；設定中心的活躍榜固定同時顯示兩種稱號。觀眾可用 !稱號查詢 查看。</p>
                                 </td>
                             </tr>
 
