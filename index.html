@@ -1843,11 +1843,9 @@
                 <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="rk r 牌位">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-ranking-star me-2"></i>牌位查詢</h5>
-                        <p class="card-desc">查詢 VALORANT 目前牌位、RR、上一場 RR 變化與最高牌位。<br><span class="text-white-50 small">沒帶參數時預設查詢台主綁定的帳號；加上 @ID 或 名字#TAG 可查詢其他人。</span></p>
+                        <p class="card-desc">查詢 VALORANT 目前牌位、RR、上一場 RR 變化與最高牌位。<br><span class="text-white-50 small">只查台主綁定的 VALORANT 帳號；目前不能查其他玩家（Riot 規定要玩家本人同意）。</span></p>
                         <div class="mt-3">
                             <span class="cmd-badge" onclick="copyText('!rank')">!rank</span>
-                            <span class="cmd-badge" onclick="copyText('!rank @ID')">!rank @ID</span>
-                            <span class="cmd-badge" onclick="copyText('!rank 名字#TAG')">!rank 名字#TAG</span>
                         </div>
                         <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!rk')">!rk</span> <span class="cmd-badge" onclick="copyText('!r')">!r</span> <span class="cmd-badge" onclick="copyText('!牌位')">!牌位</span></template></div>
                     </div>
@@ -1856,12 +1854,10 @@
                 <div class="col-md-6 col-lg-4 searchable-item" data-search-aliases="近況 matches">
                     <div class="glass-card">
                         <h5 class="card-title"><i class="fa-solid fa-list-check me-2"></i>最近對戰</h5>
-                        <p class="card-desc">顯示最近的對戰紀錄（預設 5 場，可指定 5～20 場），包含模式、角色、地圖、KDA 與爆頭率。<br><span class="text-white-50 small">沒帶參數時預設查詢台主綁定的帳號；加上 @ID 或 名字#TAG 可查詢其他人。</span></p>
+                        <p class="card-desc">顯示最近的對戰紀錄（預設 5 場，可指定 5～20 場），包含模式、角色、地圖、KDA 與爆頭率。<br><span class="text-white-50 small">只查台主綁定的 VALORANT 帳號；目前不能查其他玩家（Riot 規定要玩家本人同意）。</span></p>
                         <div class="mt-3">
                             <span class="cmd-badge" onclick="copyText('!最近對戰')">!最近對戰</span>
                             <span class="cmd-badge" onclick="copyText('!最近對戰 20')">!最近對戰 20</span>
-                            <span class="cmd-badge" onclick="copyText('!最近對戰 @ID')">!最近對戰 @ID</span>
-                            <span class="cmd-badge" onclick="copyText('!最近對戰 名字#TAG')">!最近對戰 名字#TAG</span>
                         </div>
                         <div class="command-details"><button type="button" class="command-details-trigger" aria-expanded="false" aria-haspopup="true">其他名稱</button><template><span class="cmd-badge" onclick="copyText('!近況')">!近況</span> <span class="cmd-badge" onclick="copyText('!matches')">!matches</span></template></div>
                     </div>
@@ -2276,7 +2272,7 @@
                                 <td>
                                     <div class="param-item">
                                         <div class="param-key key-purple">!綁定VAL 名字#TAG</div>
-                                        <div class="param-text">綁定台主的 VALORANT 帳號，觀眾沒加對象時就查台主的牌位與最近對戰。</div>
+                                        <div class="param-text">綁定台主的 VALORANT 帳號；牌位與最近對戰只查這個帳號。</div>
                                     </div>
                                 </td>
                                 <td>
@@ -2511,7 +2507,7 @@
         <footer>
             <p class="mb-1">Bot Version: 5.5.0 穩定版</p>
             <small>專為 Twitch 打造的系統</small>
-            <p class="footer-legal"><a href="https://flycatbot.com/privacy">隱私權政策</a>・<a href="https://flycatbot.com/terms">服務條款</a>・<a href="mailto:contact@flycatbot.com">contact@flycatbot.com</a></p>
+            <p class="footer-legal"><a href="https://flycatbot.com/privacy">隱私權政策</a>・<a href="https://flycatbot.com/terms">服務條款</a>・<a href="https://flycatbot.com/valorant" lang="en">VALORANT (English)</a>・<a href="mailto:contact@flycatbot.com">contact@flycatbot.com</a></p>
             <p class="footer-riot" lang="en">FlyCat BOT isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
         </footer>
 
